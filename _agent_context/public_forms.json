@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "mangelerfassung",
+      "app_id": "6a4e556cfd11f9a92c8b96ec",
+      "path": "/rest/apps/6a4e556cfd11f9a92c8b96ec/records",
+      "allowed_fields": [
+        "titel",
+        "gebaeude",
+        "bereich",
+        "standort",
+        "feststellungsdatum",
+        "hausmeister_vorname",
+        "hausmeister_nachname",
+        "beschreibung",
+        "status",
+        "beauftragt_am",
+        "behoben_am",
+        "bemerkungen"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Mangelerfassung — Formular"
+    }
+  ]
+}

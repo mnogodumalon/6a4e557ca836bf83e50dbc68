@@ -1,0 +1,10 @@
+{
+  "entities": {
+    "Mangelerfassung": {
+      "placeholders_set": 11,
+      "defaults_keys": ["feststellungsdatum", "status"],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten-Entity ohne Berechnungen. Drei separate Datumspunkte (Feststellung, Beauftragung, Behebung) sind keine start/end-Paare und stellen keine Dauer dar. Keine Preisfelder, keine Mengen, keine applookup-Ketten. Status-Pipeline statt berechneter Wert. Defaults: Erfassungstag = heute, Status = offen (initiale Phase)."
+    }
+  }
+}

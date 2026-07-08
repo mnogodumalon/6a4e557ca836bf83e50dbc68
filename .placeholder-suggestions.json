@@ -1,0 +1,15 @@
+{
+  "MangelerfassungDialog.tsx": {
+    "titel":                "z. B. Riss in der Wand Büro 3.1",
+    "gebaeude":             "z. B. Gebäude A",
+    "bereich":              "z. B. Büro 3.1 oder Küche",
+    "feststellungsdatum":   "Wann wurde es bemerkt?",
+    "hausmeister_vorname":  "z. B. Klaus",
+    "hausmeister_nachname": "z. B. Müller",
+    "beschreibung":         "Größe, Art, Folgen des Mangels...",
+    "status":               "Status wählen",
+    "beauftragt_am":        "Wann beauftragt?",
+    "behoben_am":           "Wann behoben?",
+    "bemerkungen":          "Handgriffe, Handwerker, Eile..."
+  }
+}

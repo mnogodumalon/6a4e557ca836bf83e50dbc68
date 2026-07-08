@@ -1,0 +1,1 @@
+- Mangelerfassung (mangelerfassung): titel[string/text], gebaeude[string/text], bereich[string/text], standort[geo], feststellungsdatum[date/date], hausmeister_vorname[string/text], hausmeister_nachname[string/text], beschreibung[string/textarea], fotos[file], gutachten_pdf[file], status[lookup/radio], beauftragt_am[date/date], behoben_am[date/date], bemerkungen[string/textarea]
